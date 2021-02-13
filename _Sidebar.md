@@ -1,0 +1,1 @@
+[Home](https://github.com/arunabharjun/react-client-side-search/wiki#client-side-search)
